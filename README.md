@@ -176,6 +176,11 @@ erDiagram
 | `OpenAiCompatibleClientTest` | 응답 파싱, 5xx 변환, 모델명 덮어쓰기 없음                            |
 | `ModularityTests` | 모듈 경계 위반 검증                                           |
 
+## 실습: vLLM · LiteLLM · Open WebUI
+게이트웨이와 별개로 추론 서버와 게이트웨이 오픈소스를 직접 띄워 비교했습니다. 자세한 내용은 [experiments/README.md](experiments/README.md)
+- vLLM vs Ollama: 같은 1.5B 모델에 동시 16요청을 보내면 vLLM 처리량이 Ollama(병렬 16)의 약 2.4배
+- LiteLLM: 설정 한 줄로 vLLM → Ollama 폴백 확인 (이 게이트웨이에는 아직 폴백이 없음)
+
 ---
 
 ## 한계

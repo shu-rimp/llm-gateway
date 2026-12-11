@@ -1,0 +1,16 @@
+model_list:
+  - model_name: qwen
+    litellm_params:
+      model: openai/Qwen/Qwen2.5-1.5B-Instruct
+      api_base: http://host.docker.internal:8001/v1
+      api_key: none
+  - model_name: qwen-ollama
+    litellm_params:
+      model: ollama_chat/qwen2.5:1.5b
+      api_base: http://host.docker.internal:11434
+
+litellm_settings:
+  fallbacks: [{"qwen": ["qwen-ollama"]}]
+
+general_settings:
+  master_key: sk-local-test
